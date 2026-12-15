@@ -42,6 +42,7 @@ Each challenge has its own scoring rubric tailored to the role. But across all r
 | [Creative Strategist — IM8](./challenges/creative-strategist.md) | Hard |
 | [Customer Experience Manager — IM8](./challenges/cx-manager.md) | Hard |
 | [Customer Service Executive — IM8](./challenges/customer-service-executive.md) | Medium |
+| [Head of Supply Chain — IM8](./challenges/head-of-supply-chain.md) | Hard |
 | [Marketing Intern — IM8](./challenges/marketing-intern.md) | Medium |
 | [Senior Media Buyer (Meta) — IM8](./challenges/senior-media-buyer.md) | Hard |
 | [Video Editor (Paid Social) — IM8](./challenges/video-editor-paid-social.md) | Medium |
